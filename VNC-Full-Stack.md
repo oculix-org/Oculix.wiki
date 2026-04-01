@@ -157,9 +157,9 @@ Raw encoding = uncompressed pixels. More bandwidth, but **zero corruption risk**
 
 ```mermaid
 graph LR
-    A["Java KeyEvent<br/>VK_A, VK_F1, etc."] -->|keyToXlib()| B["XLib Keysym<br/>0x61, 0xFFBE, etc."]
-    C["Java char<br/>'a', '!', '@', etc."] -->|charToXlib()| B
-    B -->|VNCClient.keyDown()| D["RFB KeyEvent<br/>to VNC server"]
+    A["Java KeyEvent\nVK_A, VK_F1"] -->|keyToXlib| B["XLib Keysym\n0x61, 0xFFBE"]
+    C["Java char\na, !, @"] -->|charToXlib| B
+    B -->|VNCClient.keyDown| D["RFB KeyEvent\nto VNC server"]
 ```
 
 ### Supported input
