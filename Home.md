@@ -54,4 +54,4 @@ OculiX picks up where SikuliX1 left off (archived March 2026) and adds productio
 
 ### About
 
-* [Heritage](./Heritage) — the MIT → SikuliX → OculiX lineage from 2009 to today
+* [Heritage] — the MIT → SikuliX → OculiX lineage from 2009 to today
