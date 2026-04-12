@@ -51,3 +51,7 @@ OculiX picks up where SikuliX1 left off (archived March 2026) and adds productio
 - [[OpenCV Migration]] — openpnp to Apertix
 - [[CI CD Infrastructure]] — GitHub Actions, Java 17
 - [[IDE Modernization]] — refactoring the monolith
+
+### About
+
+* [Heritage](./Heritage) — the MIT → SikuliX → OculiX lineage from 2009 to today
