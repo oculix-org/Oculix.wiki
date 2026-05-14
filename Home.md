@@ -5,7 +5,7 @@
 ![Java](https://img.shields.io/badge/Java-17+-orange?style=for-the-badge&logo=openjdk)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge)
 
-> **Active fork of [SikuliX1](https://github.com/RaiMan/SikuliX1)** — visual automation via OpenCV, enhanced for modern enterprise environments.
+visual automation via OpenCV, enhanced for modern enterprise environments.
 
 OculiX picks up where SikuliX1 left off (archived March 2026) and adds production-grade capabilities for remote, mobile, and multi-resolution automation.
 
