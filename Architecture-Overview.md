@@ -1,5 +1,3 @@
-# Architecture Overview
-
 ---
 
 ## Module Structure

@@ -1,5 +1,3 @@
-# Changelog
-
 > All merged PRs and significant changes since the fork from SikuliX1.
 
 ---

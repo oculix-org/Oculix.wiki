@@ -1,5 +1,3 @@
-# Differences from SikuliX
-
 > Complete list of changes between OculiX 3.0.1 and the original SikuliX1 (archived March 2026).
 
 ---

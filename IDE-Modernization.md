@@ -1,5 +1,3 @@
-# IDE Modernization
-
 ![Refactor](https://img.shields.io/badge/type-refactor-cyan?style=for-the-badge)
 
 > Breaking up the monolithic `SikulixIDE.java` (3000+ lines) into focused manager classes.

@@ -1,5 +1,3 @@
-# VNC Full Stack
-
 ![Enhanced](https://img.shields.io/badge/type-enhanced-blue?style=for-the-badge)
 ![TigerVNC](https://img.shields.io/badge/TigerVNC-vendored-green?style=for-the-badge)
 ![Production Ready](https://img.shields.io/badge/production-ready-brightgreen?style=for-the-badge)

@@ -1,7 +1,5 @@
 <div align="center">
 
-# OculiX
-
 ### **Visual automation for the real world — JVM, MIT, no commercial pitch**
 
 *OculiX looks at the screen the way a human does. No DOM, no accessibility API, no driver dependency.*

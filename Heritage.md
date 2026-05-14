@@ -1,5 +1,3 @@
-# Heritage
-
 ![Lineage](https://img.shields.io/badge/Lineage-2009→2026-blue?style=for-the-badge)
 ![Origin](https://img.shields.io/badge/Origin-MIT-red?style=for-the-badge&logo=academia)
 ![Stewardship](https://img.shields.io/badge/Stewardship-RaiMan%20→%20Julien%20Mer-purple?style=for-the-badge)

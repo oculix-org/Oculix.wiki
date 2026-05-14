@@ -1,5 +1,3 @@
-# Android ADB
-
 ![Enhanced](https://img.shields.io/badge/type-enhanced-blue?style=for-the-badge)
 ![Android 12+](https://img.shields.io/badge/Android-12+-green?style=for-the-badge&logo=android)
 

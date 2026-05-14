@@ -1,5 +1,3 @@
-# Build from Source
-
 ---
 
 ## Prerequisites

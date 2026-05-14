@@ -1,5 +1,3 @@
-# OCR Engines
-
 ![New](https://img.shields.io/badge/type-new%20feature-brightgreen?style=for-the-badge)
 ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-primary-blue?style=for-the-badge)
 ![Tesseract](https://img.shields.io/badge/Tesseract-fallback-grey?style=for-the-badge)

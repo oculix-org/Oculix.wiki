@@ -1,5 +1,3 @@
-# OpenCV Migration: openpnp to Apertix
-
 ![Upgrade](https://img.shields.io/badge/type-upgrade-blue?style=for-the-badge)
 ![OpenCV 4.10.0](https://img.shields.io/badge/OpenCV-4.10.0-green?style=for-the-badge&logo=opencv)
 

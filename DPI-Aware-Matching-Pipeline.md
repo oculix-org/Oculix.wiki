@@ -1,5 +1,3 @@
-# DPI-Aware Matching Pipeline
-
 ![New](https://img.shields.io/badge/type-new%20feature-brightgreen?style=for-the-badge)
 ![PR %2312](https://img.shields.io/badge/PR-%2312-blue?style=for-the-badge)
 

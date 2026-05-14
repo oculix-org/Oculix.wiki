@@ -1,5 +1,3 @@
-# CI/CD Infrastructure
-
 ![Upgrade](https://img.shields.io/badge/type-upgrade-blue?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-v4-black?style=for-the-badge&logo=github-actions)
 ![Java 17](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)

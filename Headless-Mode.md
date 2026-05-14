@@ -1,5 +1,3 @@
-# Headless Mode (-r)
-
 ![Fix](https://img.shields.io/badge/type-fix-red?style=for-the-badge)
 ![PR %2312](https://img.shields.io/badge/PR-%2312-blue?style=for-the-badge)
 
