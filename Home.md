@@ -35,35 +35,9 @@ OculiX is the active fork of [SikuliX1](https://github.com/RaiMan/SikuliX1) (arc
 
 Most modern automation tools (Selenium, Appium, Playwright) need a DOM, an accessibility API, or a vendor driver. That covers maybe 60% of real software. **OculiX covers the rest.**
 
-<table>
-<tr>
-<td align="center" width="20%">
-<h2>🏦</h2>
-<b>Banking & Finance</b><br>
-<sub>SAP · Oracle EBS · legacy thick clients</sub>
-</td>
-<td align="center" width="20%">
-<h2>🖥️</h2>
-<b>Mainframes</b><br>
-<sub>IBM 5250 / 3270 terminals</sub>
-</td>
-<td align="center" width="20%">
-<h2>🏪</h2>
-<b>Retail POS</b><br>
-<sub>VNC over SSH · distant fleets</sub>
-</td>
-<td align="center" width="20%">
-<h2>📱</h2>
-<b>Android fleets</b><br>
-<sub>12+ via ADB · no proprietary cloud</sub>
-</td>
-<td align="center" width="20%">
-<h2>🔀</h2>
-<b>Hybrid flows</b><br>
-<sub>Selenium for browser + OculiX for native dialogs</sub>
-</td>
-</tr>
-</table>
+| 🏦 **Banking & Finance** | 🖥️ **Mainframes** | 🏪 **Retail POS** | 📱 **Android fleets** | 🔀 **Hybrid flows** |
+|:---:|:---:|:---:|:---:|:---:|
+| SAP, Oracle EBS, legacy thick clients | IBM 5250 / 3270 terminals | VNC over SSH, distant fleets | Android 12+ via ADB, no proprietary cloud | Selenium handles the browser, OculiX the native dialogs |
 
 Visual matching + OCR + VNC + ADB, all from the **same JVM library**. Free, MIT, no telemetry, no per-seat licence.
 
