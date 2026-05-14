@@ -283,7 +283,7 @@ OculiX is community-driven and welcomes contributions of all sizes — bug repor
 <tr>
 <td valign="top" width="50%">
 
-- 📖 **Public docs site** — [docs.oculix.org](https://docs.oculix.org) (Astro Starlight, EN + FR)
+- 📖 **Public docs site** — [docs.oculix.org](https://docs.oculix.org)
 - 📰 **Articles** — [shiftopsolutions.com — OculiX series](https://shiftopsolutions.com)
 - 📬 **Newsletter** — [La Guilde](https://laguilde.substack.com) by Jean-François Fresi (French QA community)
 
